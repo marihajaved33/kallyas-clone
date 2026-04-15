@@ -1,0 +1,335 @@
+/* ================= ROOT COLORS ================= */
+:root {
+    --kallyas-red: #ff4b5a;
+    --dark-blue: #242e35;
+    --darker-blue: #1c2429;
+}
+
+/* ================= GLOBAL ================= */
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+section {
+    overflow: hidden;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    transition: all 0.3s ease;
+}
+img:hover {
+    transform: scale(1.03);
+}
+
+/* ================= HERO SECTION ================= */
+.hero-section {
+    background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), 
+                url('image/meeting.jpg');
+    background-size: cover;
+    background-position: center;
+    min-height: 85vh;
+    padding-bottom: 150px;
+}
+
+/* LOGO */
+.logo {
+    font-size: 1.8rem;
+    font-weight: 800;
+    color: white;
+}
+.logo span {
+    color: var(--kallyas-red);
+}
+
+/* ================= NAVBAR ================= */
+.navbar-nav .nav-link {
+    color: white !important;
+    margin-left: 20px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    position: relative;
+}
+
+/* underline hover */
+.navbar-nav .nav-link::after {
+    content: "";
+    position: absolute;
+    width: 0%;
+    height: 2px;
+    bottom: -5px;
+    left: 0;
+    background-color: var(--kallyas-red);
+    transition: 0.3s;
+}
+.navbar-nav .nav-link:hover::after {
+    width: 100%;
+}
+
+/* ================= TYPOGRAPHY ================= */
+.display-3 {
+    font-size: 3rem;
+    letter-spacing: -0.5px;
+    line-height: 1.2;
+}
+
+.lead-lg {
+    font-size: 1.1rem;
+    color: #ddd;
+    max-width: 800px;
+}
+
+.spacing-lg {
+    letter-spacing: 3px;
+    font-size: 0.8rem;
+}
+
+/* ================= CARDS ================= */
+.overlap-cards {
+    margin-top: -120px;
+    position: relative;
+    z-index: 10;
+}
+
+.bg-red { background-color: var(--kallyas-red) !important; }
+.bg-dark-blue { background-color: var(--dark-blue) !important; }
+.bg-darker-blue { background-color: var(--darker-blue) !important; }
+
+.short-hr {
+    width: 40px;
+    border: 2px solid white;
+    opacity: 1;
+    margin: 20px 0;
+}
+
+/* CARD HOVER */
+.overlap-cards .col-md-4,
+.bg-light .col-md-4,
+.bg-white .col-sm-6,
+.bg-light .col-sm-6 {
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.overlap-cards .col-md-4:hover,
+.bg-light .col-md-4:hover,
+.bg-white .col-sm-6:hover,
+.bg-light .col-sm-6:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+}
+
+/* ================= BUTTONS ================= */
+.btn {
+    transition: all 0.3s ease;
+}
+
+.btn-red {
+    background-color: var(--kallyas-red);
+    color: white;
+    padding: 12px 35px;
+    font-weight: bold;
+    border: none;
+    border-radius: 0;
+}
+
+.btn-red:hover {
+    background-color: #e03e4d;
+    transform: scale(1.05);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+.btn-outline-light {
+    border: 2px solid white;
+    padding: 12px 35px;
+    font-weight: bold;
+    border-radius: 0;
+}
+
+.btn-outline-light:hover {
+    background-color: white;
+    color: black;
+    transform: scale(1.05);
+}
+
+.btn.border:hover {
+    background-color: var(--kallyas-red);
+    color: white !important;
+    border-color: var(--kallyas-red);
+    transform: scale(1.05);
+}
+
+/* ================= PORTFOLIO ================= */
+.portfolio-nav li {
+    transition: all 0.3s ease;
+    position: relative;
+}
+
+.portfolio-nav li:hover {
+    color: var(--kallyas-red) !important;
+}
+
+.portfolio-nav li::after {
+    content: "";
+    position: absolute;
+    width: 0%;
+    height: 2px;
+    bottom: 0;
+    left: 0;
+    background-color: var(--kallyas-red);
+    transition: 0.3s;
+}
+
+.portfolio-nav li:hover::after {
+    width: 100%;
+}
+
+.portfolio-nav li.active::after {
+    display: none;
+}
+
+.portfolio-img {
+    height: 250px;
+    width: 100%;
+    object-fit: cover;
+    transition: transform 0.4s;
+    cursor: pointer;
+}
+
+.portfolio-img:hover {
+    transform: scale(1.05);
+}
+
+/* ================= PLAY BUTTON ================= */
+.play-btn {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 70px;
+    height: 70px;
+    border: 3px solid white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 1.5rem;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.play-btn:hover {
+    background-color: rgba(255,255,255,0.2);
+    transform: translate(-50%, -50%) scale(1.1);
+}
+
+/* ================= FORMS ================= */
+.form-control,
+.form-select {
+    border-radius: 0;
+    border: 1px solid #ddd;
+    background-color: #fafafa;
+}
+
+.form-control:focus,
+.form-select:focus {
+    box-shadow: none;
+    border-color: var(--kallyas-red);
+}
+
+/* ================= FOOTER ================= */
+.footer-links a {
+    position: relative;
+    transition: 0.3s;
+}
+
+.footer-links a::after {
+    content: "";
+    position: absolute;
+    width: 0%;
+    height: 2px;
+    bottom: -5px;
+    left: 0;
+    background-color: var(--kallyas-red);
+    transition: 0.3s;
+}
+
+.footer-links a:hover {
+    color: var(--kallyas-red) !important;
+}
+
+.footer-links a:hover::after {
+    width: 100%;
+}
+
+/* ================= RESPONSIVE ================= */
+
+/* Tablets */
+@media (max-width: 991.98px) {
+    .hero-section {
+        min-height: 60vh;
+        padding-bottom: 100px;
+    }
+
+    .display-3 {
+        font-size: 2.5rem;
+    }
+
+    .overlap-cards {
+        margin-top: -50px;
+    }
+}
+
+/* Mobile */
+@media (max-width: 767.98px) {
+    .hero-section {
+        text-align: center;
+        padding-top: 50px;
+    }
+
+    .display-3 {
+        font-size: 2rem;
+    }
+
+    .portfolio-img {
+        height: 200px;
+    }
+
+    .footer-links {
+        text-align: center !important;
+        margin-top: 20px;
+    }
+
+    .footer-links li {
+        display: block;
+        margin: 10px 0;
+    }
+
+    .overlap-cards {
+        margin-top: 20px;
+    }
+}
+
+/* Small Mobile */
+@media (max-width: 576px) {
+    .display-3 {
+        font-size: 1.8rem;
+    }
+
+    .h_btn {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .h_btn .btn {
+        width: 100%;
+        max-width: 250px;
+        margin-bottom: 10px;
+    }
+}
